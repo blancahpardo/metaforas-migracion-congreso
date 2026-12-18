@@ -7,7 +7,7 @@ Conjunto de datos y código que acompaña a la comunicación «"Flujos", "invasi
 - **Autoría:** Blanca Hernández Pardo (Universidad Pontificia Comillas), ORCID [0000-0001-9005-7577](https://orcid.org/0000-0001-9005-7577)
 - **Licencia:** CC BY 4.0 (véase [`LICENSE`](LICENSE))
 - **Versión:** 1.0.0
-- **DOI:** [pendiente: se añade tras el primer archivado en Zenodo]
+- **DOI:** [10.5281/zenodo.25397967](https://doi.org/10.5281/zenodo.25397967)
 
 ---
 
@@ -91,7 +91,9 @@ Los ficheros de datos y los *scripts* no incluyen el nombre del orador ni su afi
 
 ## 6. Cómo citar
 
-Véase [`CITATION.cff`](CITATION.cff) o el botón «Cite this repository» de GitHub.
+> Hernández Pardo, B. (2026). *Metáforas de la migración en el Congreso de los Diputados (2015-2023): datos, instrumentos y scripts a partir de ParlaMint-ES 5.0* (Versión 1.0.0) [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.25397967
+
+También puede usarse [`CITATION.cff`](CITATION.cff) o el botón «Cite this repository» de GitHub.
 
 ## 7. Referencias
 
