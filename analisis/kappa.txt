@@ -1,0 +1,3 @@
+Doble codificación ciega · 30-9-2026 · segunda codificadora: Blanca Hernández Pardo
+n = 112; acuerdo observado = 0.973; kappa de Cohen = 0.949
+Desacuerdos: [('U', 'L'), ('U', 'M'), ('U', 'M')]

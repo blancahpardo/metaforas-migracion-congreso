@@ -1,0 +1,32 @@
+{
+  "title": "Metáforas de la migración en el Congreso de los Diputados (2015-2023): datos, instrumentos y scripts a partir de ParlaMint-ES 5.0",
+  "description": "Datos, instrumentos y código del análisis de las metáforas de la migración (agua, guerra, presión, mercancía, animal, alimaña y parásito, más una categoría de control para la acogida) en los plenos del Congreso de los Diputados entre enero de 2015 y febrero de 2023, a partir de ParlaMint-ES 5.0 (http://hdl.handle.net/11356/2004). Incluye el inventario léxico, los 557 candidatos detectados con su contexto, la codificación manual uso/mención/no pertinente, la doble codificación ciega, la revisión completa y los scripts de extracción, detección y cálculo de tasas por año, periodo y mención de Canarias. Acompaña a la comunicación presentada en el Congreso Internacional Comunicáfrica (ULPGC, 2027).",
+  "upload_type": "dataset",
+  "language": "spa",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "keywords": [
+    "migración",
+    "metáfora",
+    "discurso parlamentario",
+    "Congreso de los Diputados",
+    "Canarias",
+    "ParlaMint",
+    "lingüística de corpus"
+  ],
+  "creators": [
+    {
+      "name": "Hernández Pardo, Blanca",
+      "affiliation": "Universidad Pontificia Comillas",
+      "orcid": "0000-0001-9005-7577"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "http://hdl.handle.net/11356/2004",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}

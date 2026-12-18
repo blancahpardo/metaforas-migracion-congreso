@@ -1,0 +1,8 @@
+.DS_Store
+._*
+~$*
+*.tmp
+Thumbs.db
+__pycache__/
+# Se regenera con analisis/01_extraer_intervenciones.py (39 MB)
+analisis/datos/intervenciones.tsv.gz

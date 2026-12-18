@@ -1,0 +1,57 @@
+dominio	patron	ejemplo	nota
+agua	avalanchas?	avalancha	Guía RLyLA B1; Montagut y Moragas-Fernández (2020)
+agua	oleadas?	oleada	B1
+agua	olas?	ola	ambiguo: «ola de calor», «ola de contagios»; exige referente migratorio próximo
+agua	mareas?	marea	ambiguo: «marea blanca»; exige referente
+agua	riadas?	riada	B1
+agua	aluvi(?:ón|ones)	aluvión	B1
+agua	flujos?	flujo	B1; muy convencionalizado («flujos migratorios»); se informa aparte
+agua	inund\w*	inundación
+agua	torrentes?	torrente
+agua	goteo	goteo
+agua	tsunamis?	tsunami
+agua	diluvios?	diluvio
+agua	caudal(?:es)?	caudal
+guerra	invasi(?:ón|ones)	invasión	B2; excluye «invasión de/rusa de Ucrania»
+guerra	invad\w*	invadir	B2
+guerra	invasor(?:es|as)?	invasor	B2
+guerra	asaltos?	asalto	B2; «asalto a la valla»
+guerra	asalt(?:ar|an|aron|ando|aba|aban|en)	asaltar	B2
+guerra	contingentes?	contingente	B2
+guerra	avanzadillas?	avanzadilla	B2
+guerra	hordas?	horda	Mendelsohn y Budak (2025), WAR
+guerra	ej[ée]rcitos?	ejército	exige referente
+guerra	ataques?	ataque	exige referente; muy ambiguo
+alimana	plagas?	plaga	B3
+alimana	enjambres?	enjambre	B3
+alimana	infest\w*	infestar	B3
+alimana	(?:se )?cuel(?:an|a)|colarse|colándose|colaron	colarse	B3
+alimana	alima(?:ña|ñas)	alimaña
+alimana	pulul\w*	pulular
+parasito	par[áa]sit\w*	parásito	Mendelsohn y Budak (2025), PARASITE
+parasito	sanguijuelas?	sanguijuela
+parasito	chup[óo]pter\w*	chupóptero
+parasito	paguitas?	paguita
+parasito	vivir de (?:las |los )?(?:ayudas|subvenciones|subsidios)	vivir de las ayudas
+mercancia	repart\w*	reparto	B4; ambiguo («reparto de escaños»); exige referente
+mercancia	cupos?	cupo	B4; excluye «cupo vasco»
+mercancia	cuotas?	cuota	B4; exige referente
+mercancia	lotes?	lote	B4
+mercancia	mercanc[íi]as?	mercancía
+mercancia	procesad\w*|procesar	procesar	B4
+mercancia	mano de obra barata	mano de obra barata	Mendelsohn y Budak (2025), COMMODITY
+presion	presi(?:ón|ones)	presión	B5; excluye «presión fiscal»
+presion	desbord\w*	desbordamiento	B5
+presion	satura\w*	saturación	B5
+presion	colaps\w*	colapso	B5
+presion	a reventar	a reventar
+animal	manadas?	manada	Mendelsohn y Budak (2025), ANIMAL
+animal	reba(?:ño|ños)	rebaño
+animal	estampidas?	estampida
+animal	ganado	ganado
+animal	jaulas?	jaula
+animal	cac(?:ería|erías)|caza de	cacería
+animal	como animales	como animales
+control	acog\w*	acogida	categoría de control (viaje y acogida), no deshumanizadora
+control	traves[íi]as?	travesía	control
+control	trayectos?	trayecto	control

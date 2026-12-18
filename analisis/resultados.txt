@@ -1,0 +1,69 @@
+Subcorpus migratorio: 1032 intervenciones, 1147107 palabras
+  con mención de Canarias: 143 intervenciones, 217917 palabras
+
+Candidatos revisados a mano: 557 -> {'U': 373, 'M': 95, 'L': 89}
+  Precisión del detector (U/total): 0.670
+  Metáfora presente, usada o mencionada ((U+M)/total): 0.840
+  Marca heurística de mención frente a código manual: {('no', 'U'): 366, ('no', 'M'): 74, ('si', 'M'): 21, ('no', 'L'): 88, ('si', 'U'): 7, ('si', 'L'): 1}
+
+Por dominio y código:
+  agua       total= 196 U= 170 M= 11 L= 15 precisión=0.87
+  guerra     total= 155 U=  73 M= 48 L= 34 precisión=0.47
+  mercancia  total=  95 U=  68 M= 17 L= 10 precisión=0.72
+  presion    total=  94 U=  59 M= 10 L= 25 precisión=0.63
+  animal     total=  16 U=   3 M=  8 L=  5 precisión=0.19
+  parasito   total=   1 U=   0 M=  1 L=  0 precisión=0.00
+
+Usos (U) por lema:
+  convencional agua       flujo                  131
+  convencional presion    presión                52
+  convencional mercancia  cuota                  32
+  convencional mercancia  cupo                   19
+  convencional mercancia  reparto                16
+  marcada      guerra     invasión               24
+  marcada      agua       avalancha              21
+  marcada      guerra     asalto                 16
+  marcada      guerra     ataque                 15
+  marcada      guerra     asaltar                14
+  marcada      agua       oleada                 14
+  marcada      presion    desbordamiento         4
+  marcada      animal     manada                 3
+  marcada      agua       ola                    2
+  marcada      presion    saturación             2
+  marcada      guerra     invadir                2
+  marcada      agua       marea                  1
+  marcada      presion    colapso                1
+  marcada      guerra     contingente            1
+  marcada      mercancia  mano de obra barata    1
+  marcada      guerra     invasor                1
+  marcada      agua       goteo                  1
+
+Por año (U marcada / U convencional / M), tasas por 100 000 palabras:
+  2015 palabras= 182369 Umarc=  7 (  3.8) Uconv= 53 ( 29.1) M= 18 (  9.9)
+  2016 palabras= 105170 Umarc=  3 (  2.9) Uconv= 17 ( 16.2) M=  3 (  2.9)
+  2017 palabras=  89244 Umarc=  0 (  0.0) Uconv= 23 ( 25.8) M=  6 (  6.7)
+  2018 palabras= 188989 Umarc=  8 (  4.2) Uconv= 77 ( 40.7) M= 15 (  7.9)
+  2019 palabras=  60599 Umarc=  3 (  5.0) Uconv=  6 (  9.9) M=  0 (  0.0)
+  2020 palabras= 141024 Umarc= 19 ( 13.5) Uconv=  9 (  6.4) M=  3 (  2.1)
+  2021 palabras= 109777 Umarc= 21 ( 19.1) Uconv= 22 ( 20.0) M= 12 ( 10.9)
+  2022 palabras= 244977 Umarc= 62 ( 25.3) Uconv= 42 ( 17.1) M= 38 ( 15.5)
+  2023 palabras=  24958 Umarc=  0 (  0.0) Uconv=  1 (  4.0) M=  0 (  0.0)
+
+Por periodo (U marcada / U convencional / M), tasas por 100 000 palabras:
+  2015-2019 palabras= 626371 Umarc= 21 (  3.4) Uconv=176 ( 28.1) M= 42 (  6.7)
+  2020-2023 palabras= 520736 Umarc=102 ( 19.6) Uconv= 74 ( 14.2) M= 53 ( 10.2)
+
+Canarias frente al resto (tasas por 100 000 palabras):
+  canarias=si palabras=  217917 Umarc= 45 ( 20.7) Uconv= 53 ( 24.3) M= 16 (  7.3)
+  canarias=no palabras=  929190 Umarc= 78 (  8.4) Uconv=197 ( 21.2) M= 79 (  8.5)
+  Dominio de la metáfora marcada en intervenciones con Canarias:
+   [(('guerra', 'invasión'), 20), (('agua', 'avalancha'), 9), (('agua', 'oleada'), 4), (('presion', 'desbordamiento'), 3), (('guerra', 'asaltar'), 3), (('guerra', 'invadir'), 2), (('animal', 'manada'), 1), (('agua', 'goteo'), 1), (('presion', 'saturación'), 1), (('guerra', 'asalto'), 1)]
+  Metáfora marcada por periodo, Canarias frente al resto:
+   2015-2019 canarias=si Umarc=  5 (  5.9)
+   2015-2019 canarias=no Umarc= 16 (  3.0)
+   2020-2023 canarias=si Umarc= 40 ( 30.1)
+   2020-2023 canarias=no Umarc= 62 ( 16.0)
+  Años de la metáfora marcada en intervenciones con Canarias:
+   [('2015', 2), ('2016', 2), ('2018', 1), ('2020', 12), ('2021', 20), ('2022', 8)]
+
+Categoría de control: resultados en resultados_control.txt (07_control.py).

@@ -1,0 +1,17 @@
+Categoría de control · 371 candidatos · cambios de revisión aplicados: 62
+Códigos: {'H': 210, 'R': 37, 'L': 17, 'V': 4, 'I': 103}
+
+Por año (tasa por 100 000 palabras):   H (asumida)   R (atribuida/rechazada)
+  2015: H= 51 ( 28.0)   R=  6 (  3.3)
+  2016: H= 37 ( 35.2)   R=  2 (  1.9)
+  2017: H= 54 ( 60.5)   R= 10 ( 11.2)
+  2018: H= 36 ( 19.0)   R=  3 (  1.6)
+  2020: H=  3 (  2.1)   R=  4 (  2.8)
+  2021: H=  4 (  3.6)   R=  0 (  0.0)
+  2022: H= 23 (  9.4)   R= 12 (  4.9)
+  2023: H=  2 (  8.0)   R=  0 (  0.0)
+
+  2015-2019: H=178 ( 28.4)  R=21 (  3.4)
+  2020-2023: H=32 (  6.1)  R=16 (  3.1)
+  Canarias=si: H=19 (  8.7)  R=11 (  5.0)
+  Canarias=no: H=191 ( 20.6)  R=26 (  2.8)
